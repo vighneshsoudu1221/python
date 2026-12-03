@@ -43,10 +43,11 @@ print(out)"""
 #5.Write a Python program to find the key and value whose value is the second highest in a dictionary.
 #Input:{"A": 80, "B": 95, "C": 70, "D": 90}
 #Output:D-90
-num={"A":80, "B":95,"C":70,"D":90}
-long=0
-for i in num.key():
-    if 
+# num={"A":80, "B":95,"C":70,"D":90}
+# long=0
+# for i in num.key():
+
+
 
         
     
